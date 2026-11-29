@@ -1,0 +1,211 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+.projects{
+    width: 82%;
+    height:auto;
+    border:1px solid #2B2B2B;
+    border-radius:5px;
+    background-color: #191919;
+}
+
+.projects .프로젝트헤더{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.projects .프로젝트헤더 p{
+    color:white;
+    font-weight: 600;
+    font-family: "Noto Sans", sans-serif;
+    margin-left:15px;
+    margin-top:13px;
+    font-size:32px;
+}
+
+
+
+
+
+.projects .프로젝트헤더 .오른쪽 .search{
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    box-sizing: border-box;
+    padding: 0 6px;
+    border:2px solid transparent;
+    border-radius:5px;
+    background-color: #292929;
+    color:#2b2b2b;
+    height:32px;
+    margin-right: 10px;
+}
+
+.projects .프로젝트헤더 .오른쪽 .search input{
+    border:2px solid transparent;
+    outline:none;
+    border-radius:5px;
+    background-color: transparent;
+    color:white;
+}
+
+
+.projects .프로젝트헤더 .오른쪽 .search i{
+    color:#414141;
+}
+
+.projects .프로젝트헤더 .오른쪽 .search:hover{
+    border:2px solid #414141;
+    border-radius:5px;
+    background-color: #292929;
+    color:#414141;
+}
+
+.projects .프로젝트헤더 .오른쪽 .search input:focus{
+    outline: none;
+    
+}
+.projects .프로젝트헤더 .오른쪽 .search:focus-within{
+    border-color: #0A6EC8;
+    border-width: 2px;
+}
+
+.projects .프로젝트헤더 .오른쪽 .add {
+    display: inline-flex;
+    height:32px;
+    align-items: center;
+    background-color: #191919;
+    border:1px solid #2B2B2B;
+    border-radius:5px;
+    color:white;
+    justify-items: center;
+    margin:0;
+    
+}
+
+.projects .프로젝트헤더 .오른쪽 .add:hover {
+    display: inline-flex;
+    height:32px;
+    align-items: center;
+    background-color: #292929;
+    border:1px solid #414141;
+    border-radius:5px;
+    color:white;
+    justify-items: center;
+    margin:0;
+    
+}
+
+
+.projects .프로젝트헤더 .오른쪽 .add p{
+    font-size:20px;
+    margin-right:10px;
+    margin-left:2px;
+    margin-block:0;
+    font-weight: 500;
+}
+
+.projects .프로젝트헤더 .오른쪽 .new{
+    display: inline-flex;
+    height:32px;
+    align-items: center;
+    background-color: #0A6EC8;
+    border:1px solid #0A6EC8;
+    border-radius: 5px;
+    color:white;
+    margin-block: 0;
+}
+
+.projects .프로젝트헤더 .오른쪽 .new p{
+    font-size:20px ;
+    margin-block:0;
+    margin-left:5px;
+    margin-right:5px;
+    font-weight: 500;
+}
+
+.projects .프로젝트{
+    justify-content: space-around;
+    align-items: center;
+    width:100%;
+    color:white;
+    font-weight: 500;
+    display: flex;
+    flex-direction: row;
+
+}
+
+.projects .프로젝트 .name{
+    width:400px;
+}
+
+.projects .프로젝트 .platform{
+    width:100px;
+}
+
+.projects .프로젝트 .version{
+    width:150px;
+}
+
+.projects .프로젝트 .modified{
+    width:150px;
+}
+
+
+.projects .프로젝트 i{
+    display: grid;
+    align-items: center;
+    justify-items: center;
+    width:32px;
+    height:32px;
+}
+
+.projects .프로젝트들 .프로젝트들헤더{
+    background-color: #222222;
+    display:flex;
+    width:100%-1px;
+    border:1px solid #414141;
+}
+
+.projects .프로젝트 i:hover{
+    background-color:#414141;
+    width:32px;
+    height:32px;
+    border-radius:5px;
+}
+
+.projects .프로젝트 p{
+    padding-left:3px;
+    align-items: center;
+    border-radius: 5px;
+    height:40px;
+    margin-block:3px;
+    display: flex;
+}
+
+.projects .프로젝트 p:hover{
+    background-color:#414141;
+    align-items: center;
+    padding-left:3px;
+}
+
+.projects .프로젝트 a{
+    text-decoration: none;
+}
+
+.projects .프로젝트 a > .project-name{
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    line-height: 1.1;
+}
+
+.projects .프로젝트 .project-url{
+    color: #a0a0a0;
+    font-size: 12px;
+}
+
+.projects .프로젝트 p,i{
+    color:white;
+}

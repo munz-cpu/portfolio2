@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+.skills{
+    width: 82%;
+    height:auto;
+    border:1px solid #2B2B2B;
+    border-radius:5px;
+    background-color: #191919;
+    font-family:'Noto Sans', sans-serif;
+    color:white;
+    font-weight:600;
+}
+
+.skills .스킬헤더 p{
+    font-size:32px;
+    margin:0;
+    margin-left:15px;
+    margin-top:13px;
+}
+
+.skills .카테고리{
+    margin-left:32px;
+    font-size:24px;
+    margin-bottom:12px;
+    margin-top:24px;   
+}
+
+
+.skills .스킬종류 .item{
+    width: 450px;
+    height: 150px;
+    background-color:#191919;
+    border:1px solid #414141;
+    border-radius:5px;
+    align-items: center;
+    align-content: center;
+    display:inline-flex;
+    flex-direction: row;
+    margin-right:32px;
+    margin-bottom:24px;
+}
+
+.skills .스킬종류 .item:hover{
+    box-shadow: 0 0 5px 4px grey;
+}
+
+.skills .스킬종류 .item:nth-child(2n){
+    margin-left:48px;
+    
+}
+
+.skills .스킬종류 .item i{
+    margin:10px;
+    font-size:96px;
+    display:grid;
+    align-content: center;
+    align-items: center;
+    margin-left:24px;
+}
+
+.skills .스킬종류 .item .내용 .name{
+    font-size:48px;
+    margin-left:24px;
+    margin-block:0;
+}
+
+.skills .스킬종류 .item .내용 .설명{
+    font-size:12px;
+    margin-left:24px;
+    height:48px;
+    margin-block:0;
+    color:#cbcbcb;
+}
+
+.skills .스킬종류 .item .내용 .사용시작{
+    font-size:12px;
+    margin-left:24px;
+    margin-block:0;
+    color:grey;
+}
